@@ -4,13 +4,13 @@
 Email Me 👉 ✉️ **deepakkumarchhaunkar1@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** developing sites
-- 🌱 **I’m currently learning:** Data science
+- 🌱 **I’m currently learning:** Full-Stack Development
 - 👯 **I’m looking to collaborate on:** to make my project big
-- 🤔 **I’m looking for help with:** Your project here
+- 🤔 **I’m looking for help with:**
 - 💬 **Ask me about:** Data science, Tech Support
 - 📫 **How to reach me:** deepakkumarchhaunkar1@gmail.com
 - 😄 **Pronouns:** Deepak
-- ⚡ **Fun fact:** I Love coding and machine learning
+- ⚡ **Fun fact:** I Love solving real world problem
 
 <!-- Snake Game Repo View -->
 
